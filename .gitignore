@@ -1,0 +1,9 @@
+.dart_tool/
+build/
+*.g.dart
+.flutter-plugins
+.flutter-plugins-dependencies
+android/local.properties
+android_overlay/app/src/main/cpp/cactus/libcactus.a
+android/app/src/main/cpp/cactus/libcactus.a
+assets/models/shruti.cact
